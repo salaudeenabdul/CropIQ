@@ -1,0 +1,76 @@
+{
+  "dataset_status": "SAMPLE - fabricated mock responses, not real diagnoses or ground truth",
+  "cases": [
+    {
+      "case_id": "mock-leaf-spot",
+      "image_included": false,
+      "mock_result": {
+        "identified_issue": "Sample leaf-spot-like pattern",
+        "category": "fungal",
+        "confidence": "low",
+        "severity": "med",
+        "visible_evidence": [
+          "Synthetic placeholder evidence for UI testing only"
+        ],
+        "treatment": {
+          "cultural": [
+            "SAMPLE ONLY: consult a local extension officer before acting"
+          ],
+          "organic": [],
+          "chemical_active_ingredients": [],
+          "label_note": "Follow the product label rate; use PPE and observe the pre-harvest interval"
+        },
+        "prevention": [
+          "SAMPLE ONLY: not an agronomic recommendation"
+        ],
+        "escalate": true,
+        "retake_hint": "",
+        "escalate_reason": "Mock case is intentionally marked low-confidence"
+      }
+    },
+    {
+      "case_id": "mock-unclear-photo",
+      "image_included": false,
+      "mock_result": {
+        "identified_issue": "Unable to assess sample image",
+        "category": "unclear",
+        "confidence": "low",
+        "severity": "med",
+        "visible_evidence": [],
+        "treatment": {
+          "cultural": [],
+          "organic": [],
+          "chemical_active_ingredients": [],
+          "label_note": "Follow the product label rate; use PPE and observe the pre-harvest interval"
+        },
+        "prevention": [],
+        "escalate": true,
+        "retake_hint": "Use a real test image: one leaf, daylight, and fill the frame",
+        "escalate_reason": "Mock case is intentionally unclear"
+      }
+    },
+    {
+      "case_id": "mock-healthy",
+      "image_included": false,
+      "mock_result": {
+        "identified_issue": "No issue asserted by this mock case",
+        "category": "healthy",
+        "confidence": "medium",
+        "severity": "low",
+        "visible_evidence": [
+          "Synthetic placeholder evidence for UI testing only"
+        ],
+        "treatment": {
+          "cultural": [],
+          "organic": [],
+          "chemical_active_ingredients": [],
+          "label_note": "Follow the product label rate; use PPE and observe the pre-harvest interval"
+        },
+        "prevention": [],
+        "escalate": false,
+        "retake_hint": "",
+        "escalate_reason": null
+      }
+    }
+  ]
+}

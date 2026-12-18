@@ -1,0 +1,65 @@
+{
+  "dataset_status": "SAMPLE - fabricated records for software testing only",
+  "profiles": [
+    {
+      "case_id": "cassava-yellowing-en",
+      "profile": {
+        "crop": "cassava",
+        "variety": "TMS-SAMPLE-01",
+        "age": "4 months",
+        "growth_stage": "vegetative",
+        "soil_type": "loamy",
+        "irrigation": "rain-fed",
+        "location": "Ilorin",
+        "symptoms": "lower leaves are turning yellow",
+        "language": "en"
+      },
+      "sample_message": "My cassava is four months old and the lower leaves are turning yellow."
+    },
+    {
+      "case_id": "maize-spots-pcm",
+      "profile": {
+        "crop": "maize",
+        "variety": "white maize",
+        "age": "7 weeks",
+        "growth_stage": "vegetative",
+        "soil_type": "sandy loam",
+        "irrigation": "rain-fed",
+        "location": "Offa",
+        "symptoms": "small brown marks on two leaves",
+        "language": "pcm"
+      },
+      "sample_message": "My maize don reach seven weeks; I see small brown marks for two leaves."
+    },
+    {
+      "case_id": "tomato-intake-yo",
+      "profile": {
+        "crop": "tomato",
+        "variety": "",
+        "age": "",
+        "growth_stage": "",
+        "soil_type": "",
+        "irrigation": "",
+        "location": "Omu-Aran",
+        "symptoms": "some leaves are curling",
+        "language": "yo"
+      },
+      "sample_message": "Awọn ewe tomati mi kan n yi; kini alaye miiran ti o nilo?"
+    },
+    {
+      "case_id": "sorghum-healthy-en",
+      "profile": {
+        "crop": "sorghum",
+        "variety": "",
+        "age": "10 weeks",
+        "growth_stage": "vegetative",
+        "soil_type": "unknown",
+        "irrigation": "rain-fed",
+        "location": "Kwara State",
+        "symptoms": "no visible symptoms",
+        "language": "en"
+      },
+      "sample_message": "My sorghum looks normal. What should I monitor this week?"
+    }
+  ]
+}

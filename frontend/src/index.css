@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap');
+
+:root {
+  --g: #0ABA6E;
+  --gl: rgba(10, 186, 110, 0.09);
+  --gd: #078A52;
+  --k: #0C0C0C;
+  --k7: #2d2d2d;
+  --k5: #666666;
+  --k3: #b8b8b8;
+  --k1: #f4f4f2;
+  --w: #ffffff;
+  --bd: #e6e6e3;
+  --red: #E84040;
+  --amber: #F5A623;
+  --fs: 'Cormorant Garamond', Georgia, serif;
+  --fn: 'DM Sans', system-ui, sans-serif;
+  --fm: 'JetBrains Mono', monospace;
+  font-family: var(--fn);
+  color: var(--k);
+  background: var(--w);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
